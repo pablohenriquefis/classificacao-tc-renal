@@ -1,0 +1,31 @@
+{
+  "threshold": 0.5,
+  "accuracy": 0.7606527651858568,
+  "sensitivity": 0.7598039215686274,
+  "specificity": 0.7617107942973523,
+  "precision": 0.7989690721649485,
+  "f1": 0.7788944723618091,
+  "auc_roc": 0.8741913262249911,
+  "tn": 374,
+  "fp": 117,
+  "fn": 147,
+  "tp": 465,
+  "confusion_matrix": [
+    [
+      374,
+      117
+    ],
+    [
+      147,
+      465
+    ]
+  ],
+  "sensitivity_by_subtype": {
+    "Cyst": 1.0,
+    "Tumor": 0.27586206896551724,
+    "Stone": 1.0
+  },
+  "best_epoch": 9,
+  "best_val_auc": 0.9329566178134526,
+  "train_time_min": 18.04
+}

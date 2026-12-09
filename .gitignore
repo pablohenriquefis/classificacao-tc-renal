@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dados brutos e arquivos compactados (baixados via kagglehub)
+ct_kidney/
+*.zip
+*.tar.gz
+*.jpg
+*.jpeg
+*.dcm
+
+# Checkpoints pesados de modelos PyTorch
+*.pt
+*.pth
+*.ckpt
+
+# Sistema operacional e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

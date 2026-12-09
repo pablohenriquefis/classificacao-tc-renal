@@ -1,0 +1,5 @@
+Experimento,Acurácia,Sensibilidade,Especificidade,F1-score,AUC-ROC,Sens_Cyst,Sens_Tumor,Sens_Stone,Melhor_Epoca
+01_none,0.7017,0.6699,0.7413,0.7137,0.6961,1.0,0.0049,1.0,3
+02_geom,0.7815,0.6699,0.9206,0.7729,0.796,1.0,0.0049,1.0,6
+03_geom_intensity,0.7081,0.683,0.7393,0.7219,0.7711,1.0,0.0443,1.0,3
+04_geom_intensity_mix,0.806,0.6552,0.9939,0.7894,0.8463,1.0,0.0049,0.9291,5
